@@ -51,7 +51,7 @@
 ### 📊 Frameworks & Development
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=streamlit" alt="Streamlit" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
 </p>
 
 ### 🗄️ Databases & Developer Tools
