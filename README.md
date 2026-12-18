@@ -48,10 +48,10 @@
   <img src="https://skillicons.dev/icons?i=python,sklearn,tensorflow" alt="Data science and machine learning tools" />
 </p>
 
-### 🌐 Frameworks & Development
+### 📊 Frameworks & Development
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=django,fastapi,nextjs,nodejs,express,tailwind" alt="Frameworks and development tools" />
+  <img src="https://skillicons.dev/icons?i=streamlit" alt="Streamlit" />
 </p>
 
 ### 🗄️ Databases & Developer Tools
