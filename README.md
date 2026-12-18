@@ -86,22 +86,11 @@
 - Combines Machine Learning, Deep Learning and a Honeypot system.
 - **Technologies:** Python, Django, Scikit-learn, TensorFlow, SQLite.
 
-### 🎫 Event Management System
-
-- A web-based platform for managing a single active event and its delegates.
-- Includes dynamic registration forms, QR-based admission, attendance tracking, digital ID cards and event photo galleries.
-- **Technologies:** Next.js, Express.js, TypeScript, SQLite, Prisma.
-
 ### 💰 Expense Tracker
 
 - A personal finance management application.
 - Supports income, expenses, lending, borrowing and multiple accounts.
 - **Technologies:** Python, Django, SQLite, HTML, CSS, JavaScript.
-
-### 🌦️ Weather Data Analyzer
-
-- A Python project for exploring and analyzing weather data.
-- **Technologies:** Python, NumPy, Pandas, Open-Meteo API.
 
 ---
 
